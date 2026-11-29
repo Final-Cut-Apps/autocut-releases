@@ -3,6 +3,16 @@
     <channel>
         <title>MasterCut</title>
         <item>
+            <title>MasterCut 2.0.1</title>
+            <pubDate>Sun, 29 Nov 2026 19:19:20 -0000</pubDate>
+            <sparkle:phasedRolloutInterval>1</sparkle:phasedRolloutInterval>
+            <sparkle:version>80</sparkle:version>
+            <sparkle:shortVersionString>2.0.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[<ul><li>Correções de segurança: o MasterCut confere projetos, roteiros e respostas de IA antes de ler, e os arquivos da IA e do Whisper antes de usar</li><li>Mais proteção para a sua conta e a sua licença</li><li>A partir desta versão, &quot;Voltar para a versão anterior&quot; só volta para versões com estas correções</li></ul>]]></description>
+            <enclosure url="https://github.com/Final-Cut-Apps/autocut-releases/releases/download/v2.0.1/MasterCut-2.0.1.zip" sparkle:edSignature="5Q9F1aJIrOUiFrElHA8zxwLxBAquRj+r/aY05x3ro47Sb7sm4NQqZ+Zdw44bfTJaUjv2IzHoXnHfLw3Yj6VsAQ==" length="16497700" type="application/octet-stream"/>
+        </item>
+        <item>
             <title>MasterCut 2.0.0</title>
             <pubDate>Fri, 27 Nov 2026 18:10:08 -0000</pubDate>
             <sparkle:phasedRolloutInterval>1</sparkle:phasedRolloutInterval>
